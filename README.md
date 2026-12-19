@@ -16,7 +16,7 @@
 ---
 
 <!-- BEGIN GENERATED:LAST_UPDATED -->
-**Last updated:** 2026-09-11
+**Last updated:** 2026-12-19
 <!-- END GENERATED:LAST_UPDATED -->
 
 A maintained, machine-readable catalog of medical AI datasets and benchmarks for training and evaluation. Datasets describe released data; benchmarks separately describe evaluation protocols, metrics, and their constituent datasets.
@@ -45,7 +45,7 @@ python3 scripts/check_links.py --timeout 15
 ## Catalog Status
 
 <!-- BEGIN GENERATED:CATALOG_SUMMARY -->
-55 included datasets: 3 text-only, 34 image-only, and 18 text-image pairs. 48 candidate and 1 excluded dataset records are retained for auditability. 5 included benchmarks; 0 candidate and 0 excluded benchmark records are omitted from public tables.
+56 included datasets: 4 text-only, 34 image-only, and 18 text-image pairs. 48 candidate and 1 excluded dataset records are retained for auditability. 5 included benchmarks; 0 candidate and 0 excluded benchmark records are omitted from public tables.
 <!-- END GENERATED:CATALOG_SUMMARY -->
 
 ## Catalog Navigation
@@ -72,6 +72,7 @@ python3 scripts/check_links.py --timeout 15
 | [eICU Collaborative Research Database](https://physionet.org/content/eicu-crd/2.0/) | multi-anatomy | clinical-prediction, multi-label-classification | 200.0K icu-admissions | clinical-events, diagnosis-codes | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MIT-LCP/eicu-code) [![Download](https://img.shields.io/badge/Download-0969DA?style=flat-square&logo=download&logoColor=white)](https://physionet.org/content/eicu-crd/2.0/) [![Paper](https://img.shields.io/badge/Paper-000000?style=flat-square&logo=paper&logoColor=white)](https://doi.org/10.1038/sdata.2018.178) | PhysioNet Credentialed Health Data License 1.5.0 (credentialed; DUA; commercial: no) |
 | [MIMIC-IV-Note](https://physionet.org/content/mimic-iv-note/2.2/) | multi-anatomy | clinical-prediction, multi-label-classification | 2.7M notes | clinical-note, radiology-report | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MIT-LCP/mimic-code) [![Download](https://img.shields.io/badge/Download-0969DA?style=flat-square&logo=download&logoColor=white)](https://physionet.org/content/mimic-iv-note/2.2/) [![Paper](https://img.shields.io/badge/Paper-000000?style=flat-square&logo=paper&logoColor=white)](https://doi.org/10.13026/1n74-ne17) | PhysioNet Credentialed Health Data License 1.5.0 (credentialed; DUA; commercial: no) |
 | [MIMIC-IV](https://physionet.org/content/mimiciv/3.1/) | multi-anatomy | clinical-prediction, multi-label-classification | 364.6K patients | clinical-events, diagnosis-codes | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/MIT-LCP/mimic-code) [![Download](https://img.shields.io/badge/Download-0969DA?style=flat-square&logo=download&logoColor=white)](https://physionet.org/content/mimiciv/3.1/) [![Paper](https://img.shields.io/badge/Paper-000000?style=flat-square&logo=paper&logoColor=white)](https://doi.org/10.1038/s41597-022-01899-x) | PhysioNet Credentialed Health Data License 1.5.0 (credentialed; DUA; commercial: no) |
+| [Health Vietnam 15-Language Medical Taxonomy](https://github.com/healthvietnam/healthvietnam.com) | multi-anatomy | agent-tool-use | 9.1K canonical-urls | canonical-medical-taxonomy, clinical-calculators | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/healthvietnam/healthvietnam.com) [![Download](https://img.shields.io/badge/Download-0969DA?style=flat-square&logo=download&logoColor=white)](https://zenodo.org/records/25181432) | CC-BY-4.0 (open; commercial: yes) |
 
 ### Image Only
 
@@ -250,16 +251,17 @@ Benchmarks are rendered separately because one benchmark may combine multiple pu
 | Capability | Datasets |
 | --- | ---: |
 | clinical-prediction | 10 |
-| description | 12 |
+| description | 13 |
 | diagnosis | 43 |
 | localization | 14 |
 | longitudinal-comparison | 7 |
 | measurement | 9 |
-| reasoning | 8 |
+| reasoning | 9 |
 | recognition | 21 |
 | report-generation | 4 |
 | segmentation | 23 |
 | spatial-reasoning | 1 |
+| tool-use | 1 |
 <!-- END GENERATED:CAPABILITY_TABLE -->
 
 ## Caveats

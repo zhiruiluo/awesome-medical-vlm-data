@@ -4,7 +4,7 @@ Generated from `datasets/` and `benchmarks/` by `scripts/generate_tables.py`.
 
 ## Resource Types
 
-- text-only: 3
+- text-only: 4
 - image-only: 34
 - text-image-pairs: 18
 
@@ -17,7 +17,7 @@ Generated from `datasets/` and `benchmarks/` by `scripts/generate_tables.py`.
 
 - dermatology: 1
 - endoscopy: 1
-- general-biomedical: 8
+- general-biomedical: 9
 - ophthalmology: 8
 - pathology: 8
 - radiology: 30
@@ -27,16 +27,17 @@ Generated from `datasets/` and `benchmarks/` by `scripts/generate_tables.py`.
 ## Capabilities
 
 - clinical-prediction: 10
-- description: 12
+- description: 13
 - diagnosis: 43
 - localization: 14
 - longitudinal-comparison: 7
 - measurement: 9
-- reasoning: 8
+- reasoning: 9
 - recognition: 21
 - report-generation: 4
 - segmentation: 23
 - spatial-reasoning: 1
+- tool-use: 1
 
 ## Benchmarks
 
