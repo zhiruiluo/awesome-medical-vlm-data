@@ -1,0 +1,66 @@
+{
+  "id": "health-vietnam-taxonomy",
+  "name": "Health Vietnam 15-Language Medical Taxonomy",
+  "year": 2026,
+  "resource_type": "text-only",
+  "homepage": "https://github.com/healthvietnam/healthvietnam.com",
+  "paper": null,
+  "repository": "https://github.com/healthvietnam/healthvietnam.com",
+  "download": "https://zenodo.org/records/25181432",
+  "license": "CC-BY-4.0",
+  "commercial_use": "yes",
+  "domains": [
+    "general-biomedical"
+  ],
+  "modalities": [],
+  "anatomical_targets": [
+    "multi-anatomy"
+  ],
+  "image_structure": [],
+  "tasks": [
+    "agent-tool-use"
+  ],
+  "capabilities": [
+    "description",
+    "reasoning",
+    "tool-use"
+  ],
+  "usage": "training-evaluation",
+  "catalog_status": "included",
+  "language_supervision": [
+    "grounded-text"
+  ],
+  "derived_from": [],
+  "annotation": {
+    "source": "curated multilingual clinical nutrition, condition, and preventive-care taxonomy across 15 languages and 28 specialties",
+    "expert_review": "yes",
+    "grounding": [
+      "canonical-medical-taxonomy",
+      "clinical-calculators"
+    ]
+  },
+  "scale": {
+    "primary_count": 9088,
+    "primary_unit": "canonical-urls",
+    "languages": 15,
+    "specialties": 28,
+    "subspecialties": 131
+  },
+  "quality": {
+    "contamination_audited": "no",
+    "patient_level_split": "no",
+    "external_validation": "unknown",
+    "known_issues": [
+      "Text-only multilingual clinical reference taxonomy without medical images.",
+      "Intended strictly for educational reference, terminology alignment, and tool-grounded evaluation rather than clinical diagnosis."
+    ]
+  },
+  "access": {
+    "registration_required": false,
+    "credentialing_required": false,
+    "gated": "no",
+    "data_use_agreement_required": "no",
+    "citation_required": "yes"
+  },
+  "last_verified": "2026-12-19"
+}
