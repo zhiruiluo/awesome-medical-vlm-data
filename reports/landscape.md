@@ -11,7 +11,7 @@ Generated from `datasets/` and `benchmarks/` by `scripts/generate_tables.py`.
 ## Longitudinal Resources
 
 - datasets: 7
-- benchmarks: 3
+- benchmarks: 4
 
 ## Domains
 
@@ -41,4 +41,4 @@ Generated from `datasets/` and `benchmarks/` by `scripts/generate_tables.py`.
 ## Benchmarks
 
 - ophthalmology: 1
-- radiology: 4
+- radiology: 5
