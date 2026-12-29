@@ -1,0 +1,124 @@
+{
+  "id": "radaibench",
+  "name": "RadAIBench",
+  "year": 2026,
+  "homepage": "https://radaibench.org/",
+  "paper": null,
+  "repository": "https://github.com/markbekhit/radaibench-results",
+  "download": "https://huggingface.co/datasets/markbekhit/radaibench-results",
+  "leaderboard": "https://radaibench.org/",
+  "catalog_status": "included",
+  "domains": [
+    "radiology"
+  ],
+  "modalities": [
+    "chest-xray",
+    "xray",
+    "ct",
+    "mri"
+  ],
+  "tasks": [
+    "multi-label-classification",
+    "report-generation",
+    "hallucination-evaluation"
+  ],
+  "capabilities": [
+    "diagnosis",
+    "localization",
+    "report-generation",
+    "longitudinal-comparison",
+    "hallucination-detection"
+  ],
+  "companion_dataset_id": null,
+  "source_datasets": [
+    {
+      "dataset_id": "ct-rate",
+      "role": "evaluation",
+      "subset": "valid_fixed chest CT cohort"
+    }
+  ],
+  "external_sources": [
+    {
+      "name": "OrthoFrac-XR v1",
+      "homepage": "https://doi.org/10.6084/m9.figshare.32021085.v1",
+      "role": "evaluation",
+      "subset": "Integrity-cleaned musculoskeletal fracture X-rays"
+    },
+    {
+      "name": "ChestX-Det",
+      "homepage": "https://github.com/Deepwise-AILab/ChestX-Det-Dataset",
+      "role": "evaluation",
+      "subset": "Fixed test split"
+    },
+    {
+      "name": "SPIDER Multi-Center Lumbar MRI",
+      "homepage": "https://doi.org/10.5281/zenodo.10159290",
+      "role": "evaluation",
+      "subset": "Lumbar spine MRI cohort"
+    },
+    {
+      "name": "Stanford SKM-TEA",
+      "homepage": "https://stanford.redivis.com/datasets/5r8z-achpw6q4f",
+      "role": "evaluation",
+      "subset": "3T knee MRI test split"
+    },
+    {
+      "name": "Stanford Merlin",
+      "homepage": "https://doi.org/10.57761/jgnb-5m88",
+      "role": "evaluation",
+      "subset": "Emergency department abdominal CT test split"
+    },
+    {
+      "name": "MR-RATE",
+      "homepage": "https://huggingface.co/datasets/Forithmus/MR-RATE",
+      "role": "evaluation",
+      "subset": "Non-contrast brain MRI official test split"
+    }
+  ],
+  "evaluation": {
+    "protocols": [
+      "zero-shot",
+      "blinded multi-judge clinical report audit"
+    ],
+    "metrics": [
+      "ROC AUC",
+      "Expected Calibration Error",
+      "Brier score",
+      "major missed findings rate",
+      "fabrication rate",
+      "location error rate"
+    ],
+    "outputs": [
+      "class-label",
+      "free-text",
+      "scalar"
+    ],
+    "models_evaluated": null
+  },
+  "scale": {
+    "primary_count": 8,
+    "primary_unit": "active evaluation tracks"
+  },
+  "reproducibility": {
+    "prompts_available": "no",
+    "evaluation_code_available": "no",
+    "fixed_splits": "yes",
+    "contamination_audited": "yes"
+  },
+  "license": "CC-BY-4.0",
+  "commercial_use": "yes",
+  "source_license_policy": "mixed",
+  "access": {
+    "registration_required": false,
+    "credentialing_required": false,
+    "gated": "no",
+    "data_use_agreement_required": "no",
+    "citation_required": "yes"
+  },
+  "known_issues": [
+    "Public releases distribute aggregate metrics and methodology only under CC-BY-4.0; upstream imaging datasets must be obtained separately from their original custodians under each custodian's licence terms.",
+    "Narrow checklist discrimination (ROC AUC) and full clinical report error rates are reported separately and should not be conflated.",
+    "Also includes radiology speech-to-text dictation evaluation tracks that are outside the medical imaging modality taxonomy."
+  ],
+  "last_verified": "2026-12-30"
+}
